@@ -1,0 +1,11 @@
+data/
+results/
+*.wav
+*.mp3
+*.MP3
+*.aup3
+*.docx
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
